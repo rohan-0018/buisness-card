@@ -1,0 +1,82 @@
+body{
+    background-color: #F4D04E;
+    display: flex;
+    justify-content: center;    
+    align-items: center;        
+    height: 100vh;
+
+}
+.card{
+    width:400px;
+    height:500px;
+    background-color: white;
+    border-radius: 20px ; 
+    border: 2px solid black;
+    box-shadow: 10px 10px ;
+
+    
+}
+.img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.box{
+    background-color:#F4D04E ;
+    width:80px;
+    height:30px;
+    border-radius:5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-left: 40px; 
+    margin-top: 10px;
+    
+    
+}
+.para{
+    font-size: 15px;
+    color: black;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    margin-left: 20px;
+    padding-right: 30px;
+}
+.para1{
+    margin-left: 40px;
+    font-size: 15px;
+    font: bold;
+}
+.h1{
+    font-size: 20px;
+    margin-left: 40px;
+}
+.para2{
+    margin-left: 40px;
+    font-size:20px;
+    color: gray;
+    font-family: light italic;
+}
+.avatar{
+    width:25px !important;
+    height:25px !important;
+    margin-left: 40px;
+    vertical-align: middle;
+    
+
+}
+.para3{
+    display: inline-block;
+    margin-left: 10px;
+    text-align: left;
+    font-size: 15px;
+    color: black;
+    font-weight: bolder;
+    vertical-align: middle;   
+    position: relative;
+    top: -7px; 
+    margin-bottom: 5px;       
+}
